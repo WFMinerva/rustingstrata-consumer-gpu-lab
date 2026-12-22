@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="630" viewBox="0 0 1040 630" role="img"><title>First-chunk latency across the context window</title><desc>1.8.8   /   Qwen4-35B-A3B IQ4_XS   /   4 paired launches   /   seconds saved by auto, positive is faster</desc>
+<g font-family="Segoe UI,Arial,sans-serif">
+<rect x="0.00" y="0.00" width="1040.00" height="630.00" fill="#ffffff"/>
+<text x="42.0" y="42.0" font-size="15" font-weight="700" fill="#00796d" text-anchor="start">RUSTINGSTRATA     /     FIELD NOTES                                WINDOWS    +    DUAL 8 GB</text>
+<text x="998.0" y="42.0" font-size="15" font-weight="700" fill="#516679" text-anchor="end">FIG. 01</text>
+<text x="42.0" y="88.0" font-size="32" font-weight="700" fill="#152e40" text-anchor="start">First-chunk latency across the context window</text>
+<text x="42.0" y="120.0" font-size="18" font-weight="400" fill="#516679" text-anchor="start">1.8.8   /   Qwen4-35B-A3B IQ4_XS   /   4 paired launches   /   seconds saved by auto, positive is faster</text>
+<rect x="449.50" y="186.00" width="522.50" height="244.00" fill="#e9f5f0"/>
+<text x="461.5" y="174.0" font-size="16" font-weight="600" fill="#00796d" text-anchor="start">102,400 threshold lies between these prompts</text>
+<polyline stroke="#dae4e6" fill="none" stroke-width="1" stroke-linejoin="round"  points="79.0,424.0 972.0,424.0"/>
+<text x="66.0" y="429.0" font-size="15" font-weight="400" fill="#516679" text-anchor="end">-50</text>
+<polyline stroke="#dae4e6" fill="none" stroke-width="1" stroke-linejoin="round"  points="79.0,386.3 972.0,386.3"/>
+<text x="66.0" y="391.3" font-size="15" font-weight="400" fill="#516679" text-anchor="end">-40</text>
+<polyline stroke="#dae4e6" fill="none" stroke-width="1" stroke-linejoin="round"  points="79.0,348.7 972.0,348.7"/>
+<text x="66.0" y="353.7" font-size="15" font-weight="400" fill="#516679" text-anchor="end">-30</text>
+<polyline stroke="#dae4e6" fill="none" stroke-width="1" stroke-linejoin="round"  points="79.0,311.0 972.0,311.0"/>
+<text x="66.0" y="316.0" font-size="15" font-weight="400" fill="#516679" text-anchor="end">-20</text>
+<polyline stroke="#dae4e6" fill="none" stroke-width="1" stroke-linejoin="round"  points="79.0,273.3 972.0,273.3"/>
+<text x="66.0" y="278.3" font-size="15" font-weight="400" fill="#516679" text-anchor="end">-10</text>
+<polyline stroke="#dae4e6" fill="none" stroke-width="1" stroke-linejoin="round"  points="79.0,235.7 972.0,235.7"/>
+<text x="66.0" y="240.7" font-size="15" font-weight="400" fill="#516679" text-anchor="end">0</text>
+<polyline stroke="#dae4e6" fill="none" stroke-width="1" stroke-linejoin="round"  points="79.0,198.0 972.0,198.0"/>
+<text x="66.0" y="203.0" font-size="15" font-weight="400" fill="#516679" text-anchor="end">10</text>
+<polyline stroke="#152e40" fill="none" stroke-width="1.5" stroke-linejoin="round"  points="79.0,235.7 972.0,235.7"/>
+<circle cx="96.0" cy="239.2" r="5.5" fill="#bf4e2f" stroke="white" stroke-width="1.3"/>
+<circle cx="110.0" cy="236.6" r="5.5" fill="#bf4e2f" stroke="white" stroke-width="1.3"/>
+<circle cx="124.0" cy="412.0" r="5.5" fill="#bf4e2f" stroke="white" stroke-width="1.3"/>
+<circle cx="138.0" cy="234.4" r="5.5" fill="#00796d" stroke="white" stroke-width="1.3"/>
+<text x="117.0" y="456.0" font-size="17" font-weight="600" fill="#152e40" text-anchor="middle">32,674</text>
+<circle cx="229.0" cy="239.4" r="5.5" fill="#bf4e2f" stroke="white" stroke-width="1.3"/>
+<circle cx="243.0" cy="235.7" r="5.5" fill="#bf4e2f" stroke="white" stroke-width="1.3"/>
+<circle cx="257.0" cy="279.2" r="5.5" fill="#bf4e2f" stroke="white" stroke-width="1.3"/>
+<circle cx="271.0" cy="233.5" r="5.5" fill="#00796d" stroke="white" stroke-width="1.3"/>
+<text x="250.0" y="456.0" font-size="17" font-weight="600" fill="#152e40" text-anchor="middle">65,543</text>
+<circle cx="362.0" cy="238.8" r="5.5" fill="#bf4e2f" stroke="white" stroke-width="1.3"/>
+<circle cx="376.0" cy="241.1" r="5.5" fill="#bf4e2f" stroke="white" stroke-width="1.3"/>
+<circle cx="390.0" cy="215.0" r="5.5" fill="#00796d" stroke="white" stroke-width="1.3"/>
+<circle cx="404.0" cy="230.0" r="5.5" fill="#00796d" stroke="white" stroke-width="1.3"/>
+<text x="383.0" y="456.0" font-size="17" font-weight="600" fill="#152e40" text-anchor="middle">98,150</text>
+<circle cx="495.0" cy="238.1" r="5.5" fill="#bf4e2f" stroke="white" stroke-width="1.3"/>
+<circle cx="509.0" cy="241.1" r="5.5" fill="#bf4e2f" stroke="white" stroke-width="1.3"/>
+<circle cx="523.0" cy="229.1" r="5.5" fill="#00796d" stroke="white" stroke-width="1.3"/>
+<circle cx="537.0" cy="240.7" r="5.5" fill="#bf4e2f" stroke="white" stroke-width="1.3"/>
+<text x="516.0" y="456.0" font-size="17" font-weight="600" fill="#152e40" text-anchor="middle">106,433</text>
+<circle cx="628.0" cy="228.2" r="5.5" fill="#00796d" stroke="white" stroke-width="1.3"/>
+<circle cx="642.0" cy="222.9" r="5.5" fill="#00796d" stroke="white" stroke-width="1.3"/>
+<circle cx="656.0" cy="227.9" r="5.5" fill="#00796d" stroke="white" stroke-width="1.3"/>
+<circle cx="670.0" cy="214.5" r="5.5" fill="#00796d" stroke="white" stroke-width="1.3"/>
+<text x="649.0" y="456.0" font-size="17" font-weight="600" fill="#152e40" text-anchor="middle">114,715</text>
+<circle cx="761.0" cy="222.4" r="5.5" fill="#00796d" stroke="white" stroke-width="1.3"/>
+<circle cx="775.0" cy="222.8" r="5.5" fill="#00796d" stroke="white" stroke-width="1.3"/>
+<circle cx="789.0" cy="230.8" r="5.5" fill="#00796d" stroke="white" stroke-width="1.3"/>
+<circle cx="803.0" cy="218.5" r="5.5" fill="#00796d" stroke="white" stroke-width="1.3"/>
+<text x="782.0" y="456.0" font-size="17" font-weight="600" fill="#152e40" text-anchor="middle">122,737</text>
+<circle cx="894.0" cy="222.3" r="5.5" fill="#00796d" stroke="white" stroke-width="1.3"/>
+<circle cx="908.0" cy="208.8" r="5.5" fill="#00796d" stroke="white" stroke-width="1.3"/>
+<circle cx="922.0" cy="268.6" r="5.5" fill="#bf4e2f" stroke="white" stroke-width="1.3"/>
+<circle cx="936.0" cy="230.2" r="5.5" fill="#00796d" stroke="white" stroke-width="1.3"/>
+<text x="915.0" y="456.0" font-size="17" font-weight="600" fill="#152e40" text-anchor="middle">126,878</text>
+<text x="14.0" y="495.0" font-size="13" font-weight="600" fill="#516679" text-anchor="start">Mean</text>
+<text x="117.0" y="495.0" font-size="17" font-weight="700" fill="#bf4e2f" text-anchor="middle">-11.92</text>
+<text x="250.0" y="495.0" font-size="17" font-weight="700" fill="#bf4e2f" text-anchor="middle">-3.00</text>
+<text x="383.0" y="495.0" font-size="17" font-weight="700" fill="#00796d" text-anchor="middle">+1.18</text>
+<text x="516.0" y="495.0" font-size="17" font-weight="700" fill="#bf4e2f" text-anchor="middle">-0.42</text>
+<text x="649.0" y="495.0" font-size="17" font-weight="700" fill="#00796d" text-anchor="middle">+3.27</text>
+<text x="782.0" y="495.0" font-size="17" font-weight="700" fill="#00796d" text-anchor="middle">+3.20</text>
+<text x="915.0" y="495.0" font-size="17" font-weight="700" fill="#00796d" text-anchor="middle">+0.85</text>
+<text x="14.0" y="524.0" font-size="13" font-weight="600" fill="#516679" text-anchor="start">Median</text>
+<text x="117.0" y="524.0" font-size="17" font-weight="700" fill="#bf4e2f" text-anchor="middle">-0.60</text>
+<text x="250.0" y="524.0" font-size="17" font-weight="700" fill="#bf4e2f" text-anchor="middle">-0.51</text>
+<text x="383.0" y="524.0" font-size="17" font-weight="700" fill="#00796d" text-anchor="middle">+0.34</text>
+<text x="516.0" y="524.0" font-size="17" font-weight="700" fill="#bf4e2f" text-anchor="middle">-1.00</text>
+<text x="649.0" y="524.0" font-size="17" font-weight="700" fill="#00796d" text-anchor="middle">+2.73</text>
+<text x="782.0" y="524.0" font-size="17" font-weight="700" fill="#00796d" text-anchor="middle">+3.47</text>
+<text x="915.0" y="524.0" font-size="17" font-weight="700" fill="#00796d" text-anchor="middle">+2.50</text>
+<text x="42.0" y="566.0" font-size="17" font-weight="400" fill="#516679" text-anchor="start">One dot per pair in chronological order at each prompt length. Horizontal spacing is categorical.</text>
+<text x="42.0" y="596.0" font-size="17" font-weight="400" fill="#516679" text-anchor="start">All observations retained, including a slow third auto launch. First chunk can precede visible text.</text></g></svg>

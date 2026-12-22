@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; img-src 'self' file:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Two 8 GB GPUs · RustingStrata field notes</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f5;color:#142d40;font:16px/1.6 "Segoe UI","Microsoft YaHei",sans-serif}header{background:#122d3e;color:white}main,header div,nav,footer{max-width:1110px;margin:auto;padding:22px 24px}header div{padding-block:46px}header span,small{font-size:13px;font-weight:700;letter-spacing:1.5px;color:#8edbc6}h1{font-size:clamp(29px,5vw,53px);line-height:1.14;margin:.45em 0}.lead{color:#d9e7ee;margin:0;font-size:18px}a{color:#00665e;text-decoration-thickness:1px;text-underline-offset:4px}nav{display:flex;gap:14px 26px;flex-wrap:wrap;padding-bottom:0}nav a{font-weight:600}section{background:white;border:1px solid #dce5e7;border-radius:14px;overflow:hidden;margin:0 0 26px;scroll-margin-top:15px}section>img{width:100%;display:block}section>p{margin:0;padding:18px 28px;background:#f8fbfb;color:#415a69}button,select{color:#143b4a;background:#fff;border:1px solid #aabec6;border-radius:7px;font:inherit;padding:7px 12px;max-width:100%}button{cursor:pointer}button:hover,button:focus-visible{background:#def3ed}button:disabled{opacity:.5}#lang{float:right;background:transparent;color:white}#lab{padding:24px 32px 32px;border-top:1px solid #dee8e8}.tools{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.tools span{margin-left:auto;font-variant-numeric:tabular-nums}.pair{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin:24px 0 0;align-items:center}.picture{text-align:center;background:#f1f6f7;border-radius:8px;padding:15px}.picture img{width:100%;height:384px;object-fit:contain;display:block}h2{font-size:24px;margin:0 0 10px}small{color:#006b61}article{background:#f2f7f8;border-left:4px solid #087963;padding:12px 18px;margin:12px 0}article.miss{border-color:#ba542d;background:#fdf4ee}article b{float:right;color:#00665e}article.miss b{color:#a34121}.value{font-size:21px;font-weight:600}.meta{font-size:14px;color:#465e6b}#hint{color:#92401e;font-size:15px}#dots{display:grid;grid-template-columns:repeat(28,1fr);gap:4px;margin:20px 0 12px}#dots button{padding:0;border:0;aspect-ratio:1;border-radius:4px;background:#d1e7e3}#dots button.bad{background:#cc5a31}#dots button.on{outline:3px solid #153c51;outline-offset:0}footer{padding-top:0;color:#526876}body:not(.zh) [lang=zh],body.zh [lang=en]{display:none}aside{padding:14px 25px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}aside strong{font-size:18px}#empty{padding:10px}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{padding:8px;text-align:right;border-bottom:1px solid #e6edee}th{background:#f1f6f7;font-size:14px}details{padding:12px 24px}summary{cursor:pointer;color:#00665e;font-weight:600}.scroll{overflow-x:auto} @media(max-width:730px){main,nav,footer{padding:12px}header div{padding:28px 16px}.pair{grid-template-columns:1fr;gap:14px}.picture img{height:265px}#lab,section>p,details{padding:14px}#dots{grid-template-columns:repeat(14,1fr)}#lang{float:none;display:block;margin-bottom:12px}.tools span{margin-left:0}.lead{font-size:16px}section{border-radius:9px}h2{font-size:20px}section>img{cursor:zoom-in}}
+</style></head>
+<body>
+<header><div><button id="lang">中文</button><span>RUSTINGSTRATA &nbsp; / &nbsp; WINDOWS &nbsp; / &nbsp; 1.8.5 → 1.8.8</span>
+<h1><span lang="en" style="font:inherit;color:inherit;letter-spacing:inherit">Two 8 GB GPUs, one local assistant</span><span lang="zh" style="font:inherit;color:inherit;letter-spacing:inherit">两张 8 GB 显卡，一个本地助理</span></h1>
+<p class="lead">RTX 4060 Ti + RTX 2070 &nbsp; · &nbsp; 32 GiB RAM &nbsp; · &nbsp; Qwen4-35B-A3B &nbsp; · &nbsp; 131,072 tokens</p></div></header>
+<nav><a href="#qsa">01 &nbsp; QSA</a><a href="#split"><span lang="en">02 &nbsp; GPU split</span><span lang="zh">02 &nbsp; 双卡分层</span></a><a href="#handoff"><span lang="en">03 &nbsp; Handoff</span><span lang="zh">03 &nbsp; 显存交接</span></a><a href="#vision"><span lang="en">04 &nbsp; 112 images</span><span lang="zh">04 &nbsp; 视觉逐题核对</span></a><a href="METHODS.md">Methods</a><a href="results/requests.csv">CSV</a></nav>
+<main>
+<section id="qsa">
+<img src="figures/curve.svg" alt="Paired first-chunk deltas by prompt length">
+<p lang="en" id="curveEn"></p><p lang="zh" id="curveZh"></p>
+<details open><summary><span lang="en">Every pair in seconds · unset minus auto</span><span lang="zh">每对首包差值（秒），正值表示自动组更快</span></summary><div class="scroll"><table id="pairs"></table></div></details>
+</section>
+<section id="split"><img src="figures/split.svg" alt="Layer split comparison">
+<p lang="en">Each row is one fresh launch. Time and energy cover three requests, excluding the explicit warm-up. The split changes layer placement. It does not specify a share of total VRAM.</p>
+<p lang="zh">每档独立启动一次。首包与双卡能耗均为三题合计，排除预热。分层比例指定的是层的分配，实际显存占用另列。图中绿色为各列有利端点，未重复验证。</p></section>
+<section id="handoff"><img src="figures/handoff.svg" alt="Board usage across two image jobs">
+<p lang="en">The application unloads the language model, waits for memory, runs one renderer and restores the model. Two successful handoffs still left a red reflection in an edited image.</p><p lang="zh">应用先卸载语言模型，确认释放后运行绘图，再恢复对话。两次交接均成功，但改成金黄色的围巾在窗上仍有红色倒影。资源调度和画面准确性要分别验收。</p></section>
+<section id="vision"><img src="figures/vision.svg" alt="Paired image outcomes">
+<div id="lab"><h2 lang="en">Inspect the four disagreements first</h2><h2 lang="zh">先看两版结果不同的四道题</h2>
+<div class="tools">
+<select id="filter" aria-label="Outcome"></select><select id="kind" aria-label="Task"></select><select id="layout" aria-label="Layout"><option value="">All / 全部尺寸</option><option>4×4</option><option>4×7</option><option>7×4</option><option>7×7</option></select>
+<span id="count" aria-live="polite"></span><button id="prev" aria-label="Previous">←</button><button id="next" aria-label="Next">→</button></div>
+<div id="dots"></div><div id="empty" hidden>0 / 0</div>
+<div class="pair" id="comparison">
+<div class="picture"><a id="full"><img id="sample" alt="Synthetic test"></a></div>
+<div><small id="id"></small><div id="question"></div><div class="value" id="key"></div><div id="answers"></div><div id="hint"></div></div></div>
+<p class="meta" lang="en">Click an image to inspect the original. Orange tiles indicate a strict miss by either version. The primary rule extracts digits. A secondary check recognizes Chinese ordinal wording. Displayed numbers are extracted answers. Times include reasoning.</p>
+<p class="meta" lang="zh">点图查看原始像素。橙色格表示至少一版未按原规则答对。主评分只抽取阿拉伯数字，另附中文序数复核。回答栏显示抽取的数字或已核对的中文序数，耗时包含推理。</p></div></section>
+</main><footer>Uses RustingStrata by Vasyl Trefilov. &nbsp; · &nbsp; <a href="README.md">English</a> &nbsp; <a href="README.zh-CN.md">中文报告</a></footer>
+<script src="gallery.js"></script><script src="curve.js"></script>
+<script>
+const el=x=>document.getElementById(x), f=el('filter'), k=el('kind'), l=el('layout')
+let zh=location.search.includes('zh'), pos=0, subset=[]
+function localize(){
+ document.body.classList.toggle('zh',zh)
+ document.documentElement.lang=zh?'zh-CN':'en'
+ el('lang').textContent=zh?'English':'中文'
+ for(let [node,labels] of [[f,zh?['两版不同','全部','1.8.7 未过','1.8.8 未过','达到上限']:['Disagreements','All results','1.8.7 misses','1.8.8 misses','Output limit']],[k,zh?['全部任务','定位','读数']:['All tasks','Locate','Read digits']]]){
+  let ix=node.selectedIndex
+  node.replaceChildren(...labels.map((s,i)=>new Option(s,i)))
+  node.selectedIndex=Math.max(0,ix)
+ }
+ el('pairs').innerHTML='<tr><th>Tokens</th><th>Unset</th><th>Auto</th><th>D1−A2</th><th>D4−A3</th><th>D5−A6</th><th>D9−A8</th></tr>'+curveData.map(r=>'<tr><td>'+r.tokens+'</td>'+[r.unset,r.auto,...r.deltas].map(x=>'<td>'+x.toFixed(2)+'</td>').join('')+'</tr>').join('')
+ const r=curveData.at(-1)
+ el('curveEn').textContent='At 126,878 tokens, mean first chunk was '+r.unset.toFixed(2)+' s unset and '+r.auto.toFixed(2)+' s with auto. The third pair reversed direction. Each arm answered all 28 lookups correctly. Click a figure to enlarge.'
+ el('curveZh').textContent='126,878 tokens 下，默认首包均值 '+r.unset.toFixed(2)+' 秒，自动组 '+r.auto.toFixed(2)+' 秒。第三对方向相反。两组均为 28/28，下面列出每对差值。点击图表可放大。'
+ draw()
+}
+function draw(){
+ subset=images.filter(t=>[t.old.passed!==t.new.passed,true,t.old.passed==='0',t.new.passed==='0',t.old.finish==='length'||t.new.finish==='length'][f.selectedIndex]&&(!k.selectedIndex||t.task===['','locate','code'][k.selectedIndex])&&(!l.value||t.size.join('×')===l.value))
+ const n=subset.length
+ pos=n?(pos+n)%n:0
+ el('count').textContent=(n?pos+1:0)+' / '+n
+ el('prev').disabled=el('next').disabled=n<2
+ el('comparison').style.display=n?'grid':'none';el('empty').hidden=!!n
+ el('dots').replaceChildren(...subset.map((t,i)=>{const b=document.createElement('button');b.title=t.id;b.setAttribute('aria-label',t.id);b.className=(t.old.passed==='0'||t.new.passed==='0'?'bad ':'')+(i===pos?'on':'');b.onclick=()=>{pos=i;draw()};return b}))
+ if(!n)return
+ const t=subset[pos]
+ el('sample').src=el('full').href=t.file_name
+ el('sample').alt=t.question;el('id').textContent=t.id
+ el('question').textContent=zh?t.question:t.task==='code'?'Read the number at row '+t.position[0]+', column '+t.position[1]+' (one-based).':'Locate the orange square. Count rows and columns from one.'
+ el('key').textContent=(zh?'标准答案　':'Target   ')+t.expected.join(', ')
+ el('answers').replaceChildren()
+ for(let [row,v] of [[t.old,'1.8.7'],[t.new,'1.8.8']]){
+  const a=document.createElement('article'),ok=row.passed==='1'
+  if(!ok)a.className='miss'
+  const out=row.format==='zh34'?'第三行,第四列':row.format==='empty'?(zh?'无可见回答':'No visible answer'):row.answer.split(' ').join(', ')
+  a.innerHTML='<b>'+(ok?(zh?'通过':'Pass'):(zh?'未过':'Miss'))+'</b>'+v+'<div class="value">'+out+'</div><div class="meta">'+Number(row.seconds).toFixed(2)+' s · '+row.tokens+' tokens · '+row.finish+'</div>'
+  el('answers').append(a)
+ }
+ el('hint').textContent=t.new.format==='zh34'?(zh?'中文序数答对了。接受此写法后，1.8.8 得分从 110 增至 111。':'Correct in Chinese. Accepting ordinals changes the 1.8.8 score from 110 to 111.'):''
+}
+for(let s of [f,k,l])s.onchange=()=>{pos=0;draw()}
+el('next').onclick=()=>{pos++;draw()};el('prev').onclick=()=>{pos--;draw()}
+el('lang').onclick=()=>{zh=!zh;localize()}
+for(let img of document.querySelectorAll('section>img')){img.style.cursor='zoom-in';img.onclick=()=>location.href=img.src}
+localize()
+</script></body></html>

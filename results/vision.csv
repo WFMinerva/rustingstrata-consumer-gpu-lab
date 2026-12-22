@@ -1,0 +1,225 @@
+run,case,target,answer,format,ordinal_pass,passed,finish,seconds,tokens
+g0v187r1,code_7x4_09,70,70,digits,1,1,stop,4.835843,15
+g0v187r1,locate_7x7_01,6 7,6 7,digits,1,1,stop,6.854369,146
+g0v187r1,code_4x4_07,88,88,digits,1,1,stop,2.411287,15
+g0v187r1,code_4x4_03,93,93,digits,1,1,stop,2.202928,38
+g0v187r1,locate_7x4_06,7 2,7 2,digits,1,1,stop,7.308462,259
+g0v187r1,code_7x4_01,78,78,digits,1,1,stop,4.297624,124
+g0v187r1,locate_4x4_04,4 3,4 3,digits,1,1,stop,3.763841,105
+g0v187r1,locate_4x4_12,2 3,2 3,digits,1,1,stop,4.066299,132
+g0v187r1,locate_4x7_07,3 2,3 2,digits,1,1,stop,2.112338,9
+g0v187r1,locate_4x4_08,4 2,4 2,digits,1,1,stop,3.525809,119
+g0v187r1,code_4x7_02,73,73,digits,1,1,stop,2.413196,41
+g0v187r1,locate_7x4_10,1 4,1 4,digits,1,1,stop,2.445976,34
+g0v187r1,code_7x4_13,96,96,digits,1,1,stop,1.983105,15
+g0v187r1,locate_4x4_00,4 4,4 4,digits,1,1,stop,1.917657,24
+g0v187r1,code_4x7_10,34,34,digits,1,1,stop,5.180767,97
+g0v187r1,locate_4x7_03,2 7,2 7,digits,1,1,stop,3.316924,54
+g0v187r1,code_7x7_08,23,23,digits,1,1,stop,3.793458,78
+g0v187r1,locate_7x4_02,6 4,6 4,digits,1,1,stop,2.171128,10
+g0v187r1,code_4x4_11,54,54,digits,1,1,stop,1.896193,25
+g0v187r1,code_7x7_04,94,94,digits,1,1,stop,3.787214,104
+g0v187r1,locate_7x7_13,4 6,none,empty,0,0,length,21.57858,1024
+g0v187r1,code_7x4_05,27,27,digits,1,1,stop,2.291987,15
+g0v187r1,locate_7x7_09,1 7,1 7,digits,1,1,stop,3.936911,97
+g0v187r1,code_7x7_00,14,14,digits,1,1,stop,2.83582,43
+g0v187r1,locate_4x7_11,3 3,3 3,digits,1,1,stop,3.325447,92
+g0v187r1,locate_7x7_05,6 4,6 4,digits,1,1,stop,6.76645,263
+g0v187r1,code_7x7_12,79,79,digits,1,1,stop,3.232325,69
+g0v187r1,code_4x7_06,46,46,digits,1,1,stop,5.219787,210
+g0v188r2,code_7x4_09,70,70,digits,1,1,stop,4.922208,15
+g0v188r2,locate_7x7_01,6 7,6 7,digits,1,1,stop,11.209931,252
+g0v188r2,code_4x4_07,88,88,digits,1,1,stop,2.192668,15
+g0v188r2,code_4x4_03,93,93,digits,1,1,stop,3.708249,107
+g0v188r2,locate_7x4_06,7 2,7 2,digits,1,1,stop,4.920143,156
+g0v188r2,code_7x4_01,78,78,digits,1,1,stop,5.157367,179
+g0v188r2,locate_4x4_04,4 3,4 3,digits,1,1,stop,4.646694,166
+g0v188r2,locate_4x4_12,2 3,2 3,digits,1,1,stop,3.01423,73
+g0v188r2,locate_4x7_07,3 2,3 2,digits,1,1,stop,3.972948,116
+g0v188r2,locate_4x4_08,4 2,4 2,digits,1,1,stop,2.39987,46
+g0v188r2,code_4x7_02,73,73,digits,1,1,stop,5.171421,204
+g0v188r2,locate_7x4_10,1 4,1 4,digits,1,1,stop,4.559224,150
+g0v188r2,code_7x4_13,96,96,digits,1,1,stop,3.212379,87
+g0v188r2,locate_4x4_00,4 4,4 4,digits,1,1,stop,5.004135,185
+g0v188r2,code_4x7_10,34,34,digits,1,1,stop,3.936144,138
+g0v188r2,locate_4x7_03,2 7,2 7,digits,1,1,stop,2.612331,38
+g0v188r2,code_7x7_08,23,23,digits,1,1,stop,6.478288,268
+g0v188r2,locate_7x4_02,6 4,6 4,digits,1,1,stop,4.752785,164
+g0v188r2,code_4x4_11,54,54,digits,1,1,stop,2.835077,79
+g0v188r2,code_7x7_04,94,94,digits,1,1,stop,3.901787,122
+g0v188r2,locate_7x7_13,4 6,4 6,digits,1,1,stop,3.495278,74
+g0v188r2,code_7x4_05,27,27,digits,1,1,stop,2.9668,82
+g0v188r2,locate_7x7_09,1 7,1 7,digits,1,1,stop,2.786678,36
+g0v188r2,code_7x7_00,14,14,digits,1,1,stop,2.810327,49
+g0v188r2,locate_4x7_11,3 3,3 3,digits,1,1,stop,5.304976,205
+g0v188r2,locate_7x7_05,6 4,6 4,digits,1,1,stop,4.137571,123
+g0v188r2,code_7x7_12,79,79,digits,1,1,stop,4.329837,149
+g0v188r2,code_4x7_06,46,46,digits,1,1,stop,2.517626,55
+g1v188r1,code_7x4_02,80,80,digits,1,1,stop,50.461725,104
+g1v188r1,code_7x4_10,30,30,digits,1,1,stop,13.389913,67
+g1v188r1,code_4x4_04,62,62,digits,1,1,stop,10.38691,63
+g1v188r1,code_4x4_00,71,71,digits,1,1,stop,7.529374,59
+g1v188r1,code_4x7_11,92,92,digits,1,1,stop,7.029875,67
+g1v188r1,locate_7x4_07,1 2,1 2,digits,1,1,stop,14.383908,100
+g1v188r1,locate_4x4_05,2 4,2 4,digits,1,1,stop,6.056902,79
+g1v188r1,locate_4x4_13,4 1,4 1,digits,1,1,stop,5.553749,106
+g1v188r1,locate_4x7_00,4 5,4 5,digits,1,1,stop,14.095993,616
+g1v188r1,locate_4x4_09,3 1,3 1,digits,1,1,stop,3.132681,79
+g1v188r1,locate_4x7_08,4 7,4 7,digits,1,1,stop,6.670676,174
+g1v188r1,locate_7x4_03,4 2,none,empty,0,0,length,21.471725,1024
+g1v188r1,code_7x4_06,20,20,digits,1,1,stop,2.608726,31
+g1v188r1,locate_4x4_01,3 4,3 4,digits,1,1,stop,3.614928,111
+g1v188r1,code_4x7_03,33,33,digits,1,1,stop,5.984951,244
+g1v188r1,code_4x4_12,92,92,digits,1,1,stop,1.775319,15
+g1v188r1,code_7x7_09,32,32,digits,1,1,stop,4.248425,133
+g1v188r1,code_4x7_07,52,52,digits,1,1,stop,3.733314,125
+g1v188r1,code_4x4_08,88,88,digits,1,1,stop,3.36891,126
+g1v188r1,code_7x7_05,17,17,digits,1,1,stop,2.892602,53
+g1v188r1,locate_7x7_10,1 4,1 4,digits,1,1,stop,2.892976,32
+g1v188r1,locate_7x4_11,2 1,2 1,digits,1,1,stop,3.799229,103
+g1v188r1,locate_7x7_06,4 1,4 1,digits,1,1,stop,3.298392,64
+g1v188r1,code_7x7_01,50,50,digits,1,1,stop,2.651901,39
+g1v188r1,locate_4x7_04,3 1,3 1,digits,1,1,stop,2.85531,65
+g1v188r1,locate_7x7_02,7 6,7 6,digits,1,1,stop,5.229978,172
+g1v188r1,code_7x7_13,85,85,digits,1,1,stop,2.392737,15
+g1v188r1,locate_4x7_12,1 2,1 2,digits,1,1,stop,2.285063,29
+g1v187r2,code_7x4_02,80,80,digits,1,1,stop,6.642193,101
+g1v187r2,code_7x4_10,30,30,digits,1,1,stop,5.748521,157
+g1v187r2,code_4x4_04,62,62,digits,1,1,stop,4.275394,146
+g1v187r2,code_4x4_00,71,71,digits,1,1,stop,3.875854,37
+g1v187r2,code_4x7_11,92,92,digits,1,1,stop,2.565743,28
+g1v187r2,locate_7x4_07,1 2,1 2,digits,1,1,stop,3.258285,43
+g1v187r2,locate_4x4_05,2 4,2 4,digits,1,1,stop,3.213743,71
+g1v187r2,locate_4x4_13,4 1,4 1,digits,1,1,stop,2.61351,50
+g1v187r2,locate_4x7_00,4 5,4 5,digits,1,1,stop,3.447433,85
+g1v187r2,locate_4x4_09,3 1,3 1,digits,1,1,stop,4.302564,150
+g1v187r2,locate_4x7_08,4 7,4 7,digits,1,1,stop,3.598827,98
+g1v187r2,locate_7x4_03,4 2,4 2,digits,1,1,stop,2.873411,55
+g1v187r2,code_7x4_06,20,20,digits,1,1,stop,2.917873,70
+g1v187r2,locate_4x4_01,3 4,3 4,digits,1,1,stop,3.244844,100
+g1v187r2,code_4x7_03,33,33,digits,1,1,stop,4.605596,171
+g1v187r2,code_4x4_12,92,92,digits,1,1,stop,2.69262,72
+g1v187r2,code_7x7_09,32,32,digits,1,1,stop,3.59981,97
+g1v187r2,code_4x7_07,52,52,digits,1,1,stop,3.984881,149
+g1v187r2,code_4x4_08,88,88,digits,1,1,stop,3.586149,129
+g1v187r2,code_7x7_05,17,17,digits,1,1,stop,2.86028,51
+g1v187r2,locate_7x7_10,1 4,1 4,digits,1,1,stop,3.186227,53
+g1v187r2,locate_7x4_11,2 1,2 1,digits,1,1,stop,1.939488,4
+g1v187r2,locate_7x7_06,4 1,4 1,digits,1,1,stop,3.12011,52
+g1v187r2,code_7x7_01,50,50,digits,1,1,stop,2.703044,39
+g1v187r2,locate_4x7_04,3 1,3 1,digits,1,1,stop,2.984711,69
+g1v187r2,locate_7x7_02,7 6,7 6,digits,1,1,stop,2.797199,32
+g1v187r2,code_7x7_13,85,85,digits,1,1,stop,2.96115,57
+g1v187r2,locate_4x7_12,1 2,1 2,digits,1,1,stop,2.209358,23
+g2v188r1,locate_7x4_12,2 2,2 2,digits,1,1,stop,7.139588,93
+g2v188r1,code_7x4_07,53,53,digits,1,1,stop,6.62336,159
+g2v188r1,code_4x4_09,54,54,digits,1,1,stop,4.152228,44
+g2v188r1,code_4x4_05,39,39,digits,1,1,stop,2.391773,42
+g2v188r1,code_4x7_12,44,44,digits,1,1,stop,5.878058,229
+g2v188r1,locate_7x4_04,5 2,5 2,digits,1,1,stop,4.887564,141
+g2v188r1,locate_4x4_06,2 2,2 2,digits,1,1,stop,1.945117,7
+g2v188r1,code_4x4_01,13,13,digits,1,1,stop,3.639544,139
+g2v188r1,locate_4x7_05,2 3,2 3,digits,1,1,stop,3.639198,99
+g2v188r1,locate_4x4_10,1 1,1 1,digits,1,1,stop,2.761565,63
+g2v188r1,locate_4x7_13,2 4,2 4,digits,1,1,stop,3.661411,110
+g2v188r1,locate_7x4_00,6 2,6 2,digits,1,1,stop,5.976368,221
+g2v188r1,code_7x4_03,71,71,digits,1,1,stop,2.072785,15
+g2v188r1,locate_4x4_02,3 3,3 3,digits,1,1,stop,2.641375,59
+g2v188r1,code_4x7_04,16,16,digits,1,1,stop,1.97218,15
+g2v188r1,locate_4x7_01,1 5,1 5,digits,1,1,stop,2.523739,42
+g2v188r1,code_7x7_06,16,16,digits,1,1,stop,3.17758,69
+g2v188r1,code_4x7_08,88,88,digits,1,1,stop,2.354427,43
+g2v188r1,code_4x4_13,94,94,digits,1,1,stop,1.921468,29
+g2v188r1,code_7x7_02,28,28,digits,1,1,stop,4.049338,111
+g2v188r1,locate_7x7_07,5 3,5 3,digits,1,1,stop,7.981951,326
+g2v188r1,locate_7x4_08,4 1,4 1,digits,1,1,stop,2.060022,6
+g2v188r1,locate_7x7_03,4 4,4 4,digits,1,1,stop,7.576011,302
+g2v188r1,locate_7x7_11,1 3,1 3,digits,1,1,stop,2.773182,32
+g2v188r1,locate_4x7_09,4 6,4 6,digits,1,1,stop,3.942295,127
+g2v188r1,code_7x4_11,41,41,digits,1,1,stop,3.656188,116
+g2v188r1,code_7x7_10,30,30,digits,1,1,stop,3.888821,109
+g2v188r1,code_4x7_00,62,62,digits,1,1,stop,2.315281,39
+g2v187r2,locate_7x4_12,2 2,2 2,digits,1,1,stop,6.490161,59
+g2v187r2,code_7x4_07,53,53,digits,1,1,stop,5.132041,119
+g2v187r2,code_4x4_09,54,54,digits,1,1,stop,5.220746,93
+g2v187r2,code_4x4_05,39,39,digits,1,1,stop,2.067896,18
+g2v187r2,code_4x7_12,44,44,digits,1,1,stop,2.667431,51
+g2v187r2,locate_7x4_04,5 2,5 2,digits,1,1,stop,4.559772,122
+g2v187r2,locate_4x4_06,2 2,2 2,digits,1,1,stop,2.199238,20
+g2v187r2,code_4x4_01,13,13,digits,1,1,stop,4.288188,153
+g2v187r2,locate_4x7_05,2 3,2 3,digits,1,1,stop,4.845058,159
+g2v187r2,locate_4x4_10,1 1,1 1,digits,1,1,stop,3.796649,112
+g2v187r2,locate_4x7_13,2 4,2 4,digits,1,1,stop,3.903794,111
+g2v187r2,locate_7x4_00,6 2,7 2,digits,0,0,stop,1.968056,4
+g2v187r2,code_7x4_03,71,71,digits,1,1,stop,2.777839,70
+g2v187r2,locate_4x4_02,3 3,3 3,digits,1,1,stop,3.246741,93
+g2v187r2,code_4x7_04,16,16,digits,1,1,stop,2.499549,51
+g2v187r2,locate_4x7_01,1 5,1 5,digits,1,1,stop,3.15626,76
+g2v187r2,code_7x7_06,16,16,digits,1,1,stop,3.178189,68
+g2v187r2,code_4x7_08,88,88,digits,1,1,stop,3.224138,94
+g2v187r2,code_4x4_13,94,94,digits,1,1,stop,2.679604,66
+g2v187r2,code_7x7_02,28,28,digits,1,1,stop,2.901613,51
+g2v187r2,locate_7x7_07,5 3,5 3,digits,1,1,stop,11.107738,481
+g2v187r2,locate_7x4_08,4 1,4 1,digits,1,1,stop,3.762601,106
+g2v187r2,locate_7x7_03,4 4,4 4,digits,1,1,stop,4.193954,108
+g2v187r2,locate_7x7_11,1 3,1 3,digits,1,1,stop,3.309987,55
+g2v187r2,locate_4x7_09,4 6,4 6,digits,1,1,stop,5.406554,203
+g2v187r2,code_7x4_11,41,41,digits,1,1,stop,3.740224,117
+g2v187r2,code_7x7_10,30,30,digits,1,1,stop,2.709153,39
+g2v187r2,code_4x7_00,62,62,digits,1,1,stop,2.36969,45
+g3v187r1,code_7x4_04,15,15,digits,1,1,stop,8.600428,184
+g3v187r1,code_7x4_12,83,83,digits,1,1,stop,5.783065,167
+g3v187r1,code_4x4_10,54,54,digits,1,1,stop,2.15562,27
+g3v187r1,code_4x4_06,21,21,digits,1,1,stop,5.011698,122
+g3v187r1,locate_7x4_05,4 4,4 4,digits,1,1,stop,5.803361,172
+g3v187r1,locate_7x4_13,5 1,5 1,digits,1,1,stop,7.919172,301
+g3v187r1,locate_4x4_07,1 2,1 2,digits,1,1,stop,2.387104,31
+g3v187r1,code_4x4_02,44,44,digits,1,1,stop,3.244346,109
+g3v187r1,locate_4x7_10,1 1,1 1,digits,1,1,stop,3.331127,71
+g3v187r1,locate_4x4_11,1 4,1 4,digits,1,1,stop,5.407749,213
+g3v187r1,code_4x7_05,63,63,digits,1,1,stop,4.303049,148
+g3v187r1,locate_7x4_09,3 3,3 3,digits,1,1,stop,5.962699,231
+g3v187r1,code_7x4_08,14,14,digits,1,1,stop,2.703724,57
+g3v187r1,locate_4x4_03,3 2,3 2,digits,1,1,stop,4.668945,174
+g3v187r1,code_4x7_13,50,50,digits,1,1,stop,1.866219,5
+g3v187r1,locate_4x7_06,3 4,3 4,digits,1,1,stop,2.605561,47
+g3v187r1,code_7x7_07,11,11,digits,1,1,stop,4.916389,168
+g3v187r1,locate_7x4_01,2 4,2 4,digits,1,1,stop,3.109854,76
+g3v187r1,locate_4x7_02,2 1,2 1,digits,1,1,stop,4.347512,151
+g3v187r1,code_7x7_03,35,35,digits,1,1,stop,5.424975,205
+g3v187r1,locate_7x7_08,3 2,3 2,digits,1,1,stop,5.63538,198
+g3v187r1,code_7x4_00,88,88,digits,1,1,stop,4.532419,179
+g3v187r1,locate_7x7_04,6 2,6 2,digits,1,1,stop,4.159933,98
+g3v187r1,locate_7x7_12,7 5,7 5,digits,1,1,stop,2.428729,8
+g3v187r1,code_4x7_01,49,49,digits,1,1,stop,2.198451,39
+g3v187r1,locate_7x7_00,2 7,2 7,digits,1,1,stop,5.403069,186
+g3v187r1,code_7x7_11,79,79,digits,1,1,stop,5.530414,216
+g3v187r1,code_4x7_09,49,49,digits,1,1,stop,1.908272,15
+g3v188r2,code_7x4_04,15,15,digits,1,1,stop,6.377315,86
+g3v188r2,code_7x4_12,83,83,digits,1,1,stop,6.72479,137
+g3v188r2,code_4x4_10,54,54,digits,1,1,stop,4.59603,156
+g3v188r2,code_4x4_06,21,21,digits,1,1,stop,2.096679,24
+g3v188r2,locate_7x4_05,4 4,4 4,digits,1,1,stop,11.000162,428
+g3v188r2,locate_7x4_13,5 1,5 1,digits,1,1,stop,6.111971,210
+g3v188r2,locate_4x4_07,1 2,1 2,digits,1,1,stop,2.456121,32
+g3v188r2,code_4x4_02,44,44,digits,1,1,stop,2.693008,63
+g3v188r2,locate_4x7_10,1 1,1 1,digits,1,1,stop,4.180159,120
+g3v188r2,locate_4x4_11,1 4,1 4,digits,1,1,stop,2.958165,72
+g3v188r2,code_4x7_05,63,63,digits,1,1,stop,2.455151,41
+g3v188r2,locate_7x4_09,3 3,3 3,digits,1,1,stop,3.446352,90
+g3v188r2,code_7x4_08,14,14,digits,1,1,stop,1.964472,15
+g3v188r2,locate_4x4_03,3 2,3 2,digits,1,1,stop,1.891154,23
+g3v188r2,code_4x7_13,50,50,digits,1,1,stop,2.539499,51
+g3v188r2,locate_4x7_06,3 4,none,zh34,1,0,stop,1.95586,6
+g3v188r2,code_7x7_07,11,11,digits,1,1,stop,3.555534,94
+g3v188r2,locate_7x4_01,2 4,2 4,digits,1,1,stop,5.47457,207
+g3v188r2,locate_4x7_02,2 1,2 1,digits,1,1,stop,2.728431,53
+g3v188r2,code_7x7_03,35,35,digits,1,1,stop,3.325254,78
+g3v188r2,locate_7x7_08,3 2,3 2,digits,1,1,stop,3.378637,60
+g3v188r2,code_7x4_00,88,88,digits,1,1,stop,3.76193,125
+g3v188r2,locate_7x7_04,6 2,6 2,digits,1,1,stop,2.718876,31
+g3v188r2,locate_7x7_12,7 5,7 5,digits,1,1,stop,5.098116,168
+g3v188r2,code_4x7_01,49,49,digits,1,1,stop,2.305268,39
+g3v188r2,locate_7x7_00,2 7,2 7,digits,1,1,stop,3.214718,60
+g3v188r2,code_7x7_11,79,79,digits,1,1,stop,3.420859,82
+g3v188r2,code_4x7_09,49,49,digits,1,1,stop,1.952293,15
